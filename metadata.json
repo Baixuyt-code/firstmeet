@@ -1,0 +1,5 @@
+{
+  "name": "Copy of Social OmniGen",
+  "description": "A cross-platform social media content generator that creates tailored text and images for LinkedIn, Twitter, and Instagram using Gemini 2.5 Flash and Gemini 3 Pro Image Preview.",
+  "requestFramePermissions": []
+}
